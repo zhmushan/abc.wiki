@@ -2,7 +2,7 @@
 
 Create `server.ts`
 ```ts
-import { Abc } from 'https://deno.land/x/net/abc/index.ts'
+import { Abc } from 'https://deno.land/x/abc/index.ts'
 
 new Abc()
   .get('/hello', c => {
