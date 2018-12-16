@@ -2,7 +2,6 @@
 * [Getting Started](https://github.com/zhmushan/abc/wiki)
 
 ## Middleware
-* [response](https://github.com/zhmushan/abc/wiki/response)
 * [logger](https://github.com/zhmushan/abc/wiki/logger)
 
 ## Documents
